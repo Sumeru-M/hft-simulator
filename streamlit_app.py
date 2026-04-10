@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 from simulator import Simulator
 
-st.title("📈 HFT Simulator (Stable Version)")
+st.title("HFT Simulator (Stable Version)")
 
 # Sliders (user controls)
 spread = st.slider("Spread", 0.1, 5.0, 1.0)
